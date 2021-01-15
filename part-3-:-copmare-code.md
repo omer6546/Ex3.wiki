@@ -1,1 +1,1 @@
-bla
+![10_80](https://github.com/omer6546/Ex3/blob/main/10_80.png)
